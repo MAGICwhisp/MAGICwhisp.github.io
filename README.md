@@ -17,4 +17,4 @@ But with their corresponding real pack name.
 
 The skin preview expects all listed PNGs to be uploaded directly into `assets/skins/`, keeping the names and capitalization exactly as entered in `pack.html`.
 
-This is a plain HTML, CSS, and JavaScript site, so it works with GitHub Pages without a build tool. The 3D preview loads skinview3d from jsDelivr.
+The 3D preview loads skinview3d from jsDelivr.
