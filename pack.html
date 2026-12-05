@@ -79,6 +79,13 @@
     import * as skinview3d from 'https://cdn.jsdelivr.net/npm/skinview3d@3.4.2/+esm';
 
     const packs = {
+      'black-vs-white-elves': {
+        title: 'Black vs White Elves',
+        description: 'A contrasting elf-themed skin collection featuring black and white styles.',
+        more: 'This pack currently has a Bedrock Edition download. Select a skin above to view it from every side.',
+        skins: ['Eliot.png', 'Ginger.png', 'Harmony.png', 'Helen.png', 'Kaley.png', 'Kilen.png', 'Lucas.png', 'Mikal.png', 'Nicholas S.png', 'Redson.png', 'Thomas.png', 'Timblewon.png', 'Wanda.png', 'Zane.png'],
+        editions: [{ name: 'Bedrock Edition', format: '.mcpack', file: 'black-vs-white-elves-bedrock.mcpack', instructions: 'Import this pack into Minecraft Bedrock Edition.' }]
+      },
       'christmas-sweater-teens': {
         title: 'Christmas Sweater Teens',
         description: 'A festive teen-themed skin collection with cozy Christmas sweater style.',
@@ -138,7 +145,7 @@
       pack.skins.forEach((filename) => {
         const option = document.createElement('option');
         option.value = filename;
-        option.textContent = filename.replace(/\.png$/i, '');
+        option.textContent = filename.replace(/\.png$/i, '').replace(/\bN S\b/, 'S');
         selector.append(option);
       });
 
